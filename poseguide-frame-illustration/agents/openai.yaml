@@ -1,0 +1,4 @@
+interface:
+  display_name: "POSEGUIDE 逐帧互动插画"
+  short_description: "直接绘制人物互动动画，强调完整动作因果、简洁轮廓与透明分层交付"
+  default_prompt: "使用 $poseguide-frame-illustration，根据我的照片与指定参考制作互动插画，交付纯装饰动画和独立人物轮廓。"
