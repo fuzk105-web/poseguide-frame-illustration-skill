@@ -1,0 +1,4 @@
+interface:
+  display_name: "Expo iOS Camera Release"
+  short_description: "Ship camera apps with verified media and payments"
+  default_prompt: "Use $expo-ios-camera-release to audit and prepare my camera app for TestFlight."
